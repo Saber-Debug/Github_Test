@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overwatch Character Tier List</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #121626;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: #f99e1a; /* สีส้มเอกลักษณ์ของ Overwatch */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .tier-container {
+            width: 100%;
+            max-width: 900px;
+            background-color: #1e2538;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        }
+
+        .tier-row {
+            display: flex;
+            border-bottom: 2px solid #121626;
+            min-height: 100px;
+        }
+
+        .tier-row:last-child {
+            border-bottom: none;
+        }
+
+        /* ส่วนหัวของแต่ละ Tier */
+        .tier-label {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100px;
+            min-width: 100px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #000000;
+            text-transform: uppercase;
+        }
+
+        /* สีประจำ Tier */
+        .tier-s { background-color: #ff7f7f; }
+        .tier-a { background-color: #ffbf7f; }
+        .tier-b { background-color: #ffdf7f; }
+        .tier-c { background-color: #ffff7f; }
+
+        /* ส่วนพื้นที่วางตัวละคร */
+        .tier-list {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            padding: 10px;
+            gap: 10px;
+            background-color: #1a1f2f;
+            flex-grow: 1;
+        }
+
+        /* การ์ดตัวละคร */
+        .character-card {
+            background-color: #2a324d;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: 500;
+            border: 1px solid #3d496d;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+            cursor: default;
+        }
+
+        .character-card:hover {
+            transform: scale(1.05);
+            background-color: #f99e1a;
+            color: #000000;
+            border-color: #f99e1a;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Overwatch Character Tier List</h1>
+
+    <div class="tier-container">
+        <!-- Tier S -->
+        <div class="tier-row">
+            <div class="tier-label tier-s">S</div>
+            <div class="tier-list">
+                <div class="character-card">Tracer</div>
+                <div class="character-card">Ana</div>
+                <div class="character-card">Kiriko</div>
+            </div>
+        </div>
+
+        <!-- Tier A -->
+        <div class="tier-row">
+            <div class="tier-label tier-a">A</div>
+            <div class="tier-list">
+                <div class="character-card">Genji</div>
+                <div class="character-card">D.Va</div>
+                <div class="character-card">Reinhard</div>
+                <div class="character-card">Mercy</div>
+            </div>
+        </div>
+
+        <!-- Tier B -->
+        <div class="tier-row">
+            <div class="tier-label tier-b">B</div>
+            <div class="tier-list">
+                <div class="character-card">Cassidy</div>
+                <div class="character-card">Sigma</div>
+                <div class="character-card">Moira</div>
+                <div class="character-card">Lucio</div>
+            </div>
+        </div>
+
+        <!-- Tier C -->
+        <div class="tier-row">
+            <div class="tier-label tier-c">C</div>
+            <div class="tier-list">
+                <div class="character-card">Reaper</div>
+                <div class="character-card">Torbjörn</div>
+                <div class="character-card">Bastion</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
